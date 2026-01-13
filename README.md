@@ -22,7 +22,7 @@ orcid: 0000-0001-9638-5651
 - Lucas Pires Ferreira  
 Mestre em economia pela Fundação Getulio Vargas.
 
-### Citatção
+### Citação
 
 Para citar este repositório, arquivos ou materiais associados, utilize o formato apresentado abaixo, adaptando conforme necessário para o contexto do seu trabalho. 
 

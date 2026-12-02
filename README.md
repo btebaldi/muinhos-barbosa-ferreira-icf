@@ -44,7 +44,7 @@ Principais resultados:
 |---|---|---|
 | Marcelo Kfoury Muinhos | Insper | [0000-0002-0441-4249](https://orcid.org/0000-0002-0441-4249) |
 | Bruno Tebaldi de Queiroz Barbosa | Escola de Economia de São Paulo (EESP-FGV) | [0000-0001-9638-5651](https://orcid.org/0000-0001-9638-5651) |
-| Lucas Pires Ferreira | Citibank | — |
+| Lucas Pires Ferreira | Barclays Investment Bank - New York | — |
 
 ---
 

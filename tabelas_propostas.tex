@@ -1,0 +1,111 @@
+% ===================== Tabela 2 (substitui a de Texto/04_Dados.tex) =====================
+\ctable[caption = {Relação de séries temporais utilizadas para construir o ICF},
+label = {tab:quadro1},
+pos = htp,
+doinside = {\footnotesize}
+]{l l l}{
+\tnote[]{Fontes: IBGE, Economática, Yahoo Finance e Banco Central do Brasil. Elaboração própria.}
+\tnote[]{S – Ajuste sazonal (banco de dados);}
+\tnote[]{D – Deflacionado (banco de dados); Di – deflacionado pelo IPCA ($i=1$) ou pelo CPI dos EUA ($i=2$);}
+\tnote[]{N – Normalização;}
+\tnote[]{S1/Di – Ajuste sazonal X12-ARIMA multiplicativo.}
+}
+{
+\toprule
+\textbf{Nome} & \textbf{Descrição} & \textbf{Tratamentos} \\
+\ML
+\multicolumn{3}{l}{\textit{Agregados monetários}} \\
+BaseM & Base monetária restrita (média d.u.) & S1/D1, dessaz. \\
+M1    & Meios de pagamento M1 (média d.u.)   & S/D, dessaz. \\
+M2    & Meios de pagamento M2 (média d.u.)   & S/D, dessaz. \\
+M3    & Meios de pagamento M3 (média d.u.)   & S/D, dessaz. \\
+M4    & Meios de pagamento M4 (média d.u.)   & S/D, dessaz. \\
+\multicolumn{3}{l}{\textit{Crédito}} \\
+ROE    & ROE de instituições financeiras (pontos, BRL) & Dessaz. \\
+RegCap & Capital regulatório do crédito bancário       & Dessaz. \\
+DemDep & Demanda total por depósitos bancários         & S1/D1, dessaz. \\
+\multicolumn{3}{l}{\textit{Custo de oportunidade}} \\
+DIPre\_1 & Taxa DI x Pré, 1 ano (\% a.a. nominal) & D, dessaz. \\
+CDS\_5   & CDS Brasil de 5 anos (pontos, USD)     & Dessaz. \\
+\multicolumn{3}{l}{\textit{Mercados de capitais}} \\
+Ibovespa  & Ibovespa, Brasil (pontos)                  & S1/D, dessaz. \\
+DowJones  & Dow Jones, EUA (pontos)                    & S1/D, dessaz. \\
+Nasdaq    & Nasdaq, EUA (pontos)                       & S1/D, dessaz. \\
+S\&P500   & S\&P 500, EUA (pontos)                     & S1/D, dessaz. \\
+PTAX      & Dólar PTAX venda (BRL/USD)                 & D, dessaz. \\
+FTSE100   & FTSE 100, Reino Unido (pontos)             & S1/D2, dessaz. \\
+Nikkei225 & Nikkei 225, Japão (pontos)                 & S1/D2, dessaz. \\
+VOLY      & Volatilidade projetada BRL/USD, 6m (\% a.a.) & Dessaz. \\
+\multicolumn{3}{l}{\textit{Setor externo}} \\
+REER   & Taxa de câmbio real efetiva (pontos)            & Dessaz. \\
+VIX    & Índice de volatilidade VIX, EUA (pontos)        & Dessaz. \\
+J\_5Y  & Título público EUA, 5 anos (\% a.a. nominal)    & Dessaz. \\
+J\_10Y & Título público EUA, 10 anos (\% a.a. nominal)   & Dessaz. \\
+J\_30Y & Título público EUA, 30 anos (\% a.a. nominal)   & Dessaz. \\
+DXY    & DXY: cesta de moedas contra o USD (pontos)      & Dessaz. \\
+\multicolumn{3}{l}{\textit{Preços}} \\
+IPCA & IPCA, inflação ao consumidor, Brasil (índice) & Dessaz. \\
+CPI  & CPI, inflação ao consumidor, EUA (índice)     & Dessaz. \\
+\bottomrule
+}
+
+% ===================== Tabela 3 (substitui a de Texto/05_Resultados.tex) =====================
+\ctable[caption = {Relação de séries temporais utilizadas para construir o ICF},
+label = {tab:quadro2},
+pos = htp,
+]{l p{0.75\textwidth}}{\tnote[]{Elaboração própria.}}
+{
+\toprule
+\textbf{Indicador} & \textbf{Extração} \\
+\ML
+Índice 1 & Replicação da metodologia de \textcite{BancoCentraldoBrasil2020} para o período de maio de 2010 a setembro de 2021.\\
+Índice 2 & Replicação da metodologia de \textcite{azzoni2000imec}. Ou seja, extraem-se $n$ componentes das variáveis utilizadas no ICF do BCB, as quais são ponderadas pelo peso do poder de explicação da componente dividido pelo peso total extraído das $n$ componentes (período de maio de 2010 a setembro de 2021).\\
+Índice 3a & Metodologia descrita no presente trabalho.\\
+\bottomrule
+}
+
+% ===================== Tabela 6 (substitui a de Texto/05_Resultados.tex) =====================
+\ctable[caption = {Relação de séries temporais utilizadas para construir o modelo VAR},
+label = {tab:quadro3},
+pos = htp,
+doinside = {\small}
+]{l p{0.55\textwidth} c}{
+    \tnote[]{Fontes: IBGE e ICF de elaboração própria.}
+    \tnote[]{d1: Primeiras diferenças.}
+    \tnote[]{ld1: Primeiras diferenças logarítmicas.}
+}
+{
+\toprule
+\textbf{Nome} & \textbf{Descrição} & \textbf{Tratamento} \\
+\ML
+\multicolumn{3}{l}{\textit{Variáveis endógenas}} \\
+IBC-BR      & Índice de atividade econômica do Banco Central IBC-BR & ld1 \\
+Indice 3a   & ICF apresentado neste trabalho & ld1 \\
+Exportações & Total de exportações do Brasil no mês (R\$ bilhões) & ld1 \\
+Importações & Total de importações do Brasil no mês (R\$ bilhões) & ld1 \\
+IPCA        & Índice de inflação ao consumidor brasileiro. Variável em percentual. & d1 \\
+\multicolumn{3}{l}{\textit{Variáveis exógenas}} \\
+Covid-19 & Dummy que controla quebras referentes à emergência sanitária e econômica em função do novo coronavírus. A variável assume valor 1 para datas de março de 2020 a setembro de 2021 (fim da periodicidade deste presente trabalho), valor 0 em caso contrário. & Nenhum \\
+\bottomrule
+}
+
+% ===================== Tabela 7 (substitui a de Texto/05_Resultados.tex) =====================
+\ctable[caption = {Testes de Causalidade de Granger para a variável IBC-BR},
+label = {tab:Tabela3},
+pos = htp,
+doinside = {\small}
+]{l c c l}{
+\tnote[]{$H_0$: a variável não causa, no sentido de Granger, o IBC-BR.}
+\tnote[]{Fonte: Elaboração própria com base nos testes de causalidade de Granger.}
+}
+{
+\toprule
+\textbf{Variável} & $\chi^2$ & \textbf{p-valor} & \textbf{Decisão (10\%)}
+\ML
+Exportações & 23{,}633 & 0{,}000 & Rejeita-se $H_0$ \\
+Importações & 18{,}412 & 0{,}000 & Rejeita-se $H_0$ \\
+IPCA        & 0{,}567  & 0{,}904 & Não se rejeita $H_0$ \\
+Indice3a    & 7{,}441  & 0{,}059 & Rejeita-se $H_0$ \\
+Todas       & 42{,}851 & 0{,}000 & Rejeita-se $H_0$ \\
+\bottomrule
+}
